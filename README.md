@@ -22,6 +22,4 @@
 - 在 Issues 里记下想做的事
 - 邀请协作者一起维护
 
-欢迎来到 sir 的 GitHub 仓库！
-
-2026-12-21：sir 第一次用 GitHub Desktop 点按钮，把本地改动提交并推送到云端。
+欢迎来到 sir 的 GitHub 仓库！2026-12-21：sir 第一次用 GitHub Desktop 点按钮，把本地改动提交并推送到云端。2026-12-21：sir 删掉了 GitHub Desktop，改用 VS Code 的源代码管理面板提交并推送。
